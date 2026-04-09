@@ -1,0 +1,14 @@
+# Build files
+build/
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+.metadata/
+
+# Object files
+*.o
+*.elf
+*.bin
+*.map
