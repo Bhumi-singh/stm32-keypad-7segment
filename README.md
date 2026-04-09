@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project demonstrates interfacing a **4x3 matrix keypad** with an **STM32F103C6 microcontroller** and displaying the pressed key on a **7-segment display (SSD)**.
+This project demonstrates interfacing a **4x3 matrix keypad** with  **STM32F103C6 microcontroller** and displaying the pressed key on a **7-segment display (SSD)**.
 
 The system initializes with a default display **“S”**, and updates dynamically when a key is pressed.
 
