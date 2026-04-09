@@ -150,10 +150,10 @@ STM32-Keypad-SSD/
 
 ---
 
-## 👨‍💻 Authors
+## 👨‍💻 Contributors
 
-* Bhumi Singh
-* Bhumi Deole
+- [Bhumi Singh](https://github.com/Bhumi-singh)
+- [Bhumi Deole](https://github.com/username-here)
 
 ---
 
